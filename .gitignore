@@ -31,3 +31,6 @@ desktop.ini
 *.pfx
 *.pem
 *.key
+
+# Editable report source (kept locally)
+docs/*.docx
