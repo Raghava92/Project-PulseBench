@@ -1,4 +1,8 @@
-# PulseBench
+<p align="center">
+  <img src="assets/visuals/PB%20Logo%20Icon.png" alt="PulseBench logo" width="128">
+</p>
+
+<h1 align="center">PulseBench</h1>
 
 PulseBench is an open-source benchmark of 16 desktop UI frameworks (Iced, Rustolonia, AwAUI, GPUI, NSH, egui, Slint, Rune, FerroUI, CUI, BUI, Dioxus, Floem, Freya, Jalium.UI and zgui) implementing the same desktop application. It compares startup, resource usage, responsiveness, rendering and UI quality to help developers choose the right framework for cross-platform desktop applications.
 
